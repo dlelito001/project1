@@ -1,0 +1,11 @@
+hostname,IPv4,MAC,room,type
+sw-core-01,10.0.0.1,aa:bb:cc:00:00:01,serwerownia,switch
+pc-101,10a.0.0.21,aa:bb:cc:00:00:21,sala 101,pc
+pc-102,10.0.0.21,aa:bb:cc:00:00:22,sala 101,pc
+ap-201,10.0.0.300,aa:bb:cc:00:00:23,sala 201,ap
+printer-01,10.0.1.10,aa:bb:cc:00:00:2,sekretariat,printer
+sw-guest-01,10.0.1.5,bbaa:bbbb:cccc:d0:d1:d2,gosci,support
+pc-lab-1,10.0.1.15,cce1:f1f1:fdfe:a0:b1:c2,lab,cce1
+pc-lab-2,10.0.1.30,bcc:bcd:bcde:e2:f3,f4,lab,server
+ap-office-1,10.0.0.50,aa:bb:cc:1a:2b:3c,sala 101,ap
+pc-admin-1,10.0.0.99,dde:eeff:ff00:a4:b5:c6,serwerownia,server
